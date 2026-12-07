@@ -1,0 +1,59 @@
+:root {
+  /* Palette — Editorial Luxury Monochrome & Warm Neutrals */
+  --color-bg: #ffffff;
+  --color-bg-soft: #f7f5f2;
+  --color-bg-muted: #efece7;
+  --color-bg-dark: #0e0e0e;
+  --color-bg-charcoal: #191919;
+
+  --color-ink: #111111;
+  --color-ink-secondary: #4a4a4a;
+  --color-ink-muted: #767676;
+  --color-ink-inverse: #ffffff;
+
+  --color-border: #e5e2dc;
+  --color-border-strong: #111111;
+
+  --color-accent: #8c6d46; /* Warm Champagne / Bronze */
+  --color-sale: #9e2a2b; /* Muted Editorial Crimson */
+  --color-success: #1f5c3a;
+  --color-warning: #a16207;
+  --color-danger: #b91c1c;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3.25rem;
+  --text-hero: clamp(2.5rem, 5.2vw, 4.75rem);
+
+  /* Layout */
+  --container-max: 1400px;
+  --container-narrow: 1120px;
+  --header-height: 72px;
+  --announcement-height: 36px;
+
+  /* Radii & Shadows */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 2px 8px rgba(17, 17, 17, 0.04);
+  --shadow-md: 0 12px 32px rgba(17, 17, 17, 0.08);
+  --shadow-lg: 0 24px 64px rgba(17, 17, 17, 0.14);
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-editorial);
+  --transition-base: 320ms var(--ease-editorial);
+  --transition-slow: 550ms var(--ease-editorial);
+}
